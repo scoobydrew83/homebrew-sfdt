@@ -15,8 +15,8 @@ require "language/node"
 class Sfdt < Formula
   desc "Salesforce DX deployment, testing, quality analysis, and release CLI"
   homepage "https://github.com/scoobydrew83/sfdt"
-  url "https://registry.npmjs.org/@sfdt/cli/-/cli-0.28.3.tgz"
-  sha256 "cc6f702865350b4c574a78bc7f6f5b76a511af3ed8796ad088dccb6f8dc38b1d"
+  url "https://registry.npmjs.org/@sfdt/cli/-/cli-0.28.4.tgz"
+  sha256 "1552e8845daab56d3c7a62abeed66cdf1c5bc921714246e543a3820cc83f50fd"
   license "MIT"
 
   depends_on "node"
